@@ -1,0 +1,11 @@
+Major = CRP
+
+Name = Isaac Fajardo
+
+Year = S (2026)
+
+Version Control = git version 2.53.0.windows.2
+
+Repository Name = WorkshopGit
+
+Plans? = Not sure.
